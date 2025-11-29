@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36705.20 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RegyliarnoeViragenie", "RegyliarnoeViragenie\RegyliarnoeViragenie.csproj", "{A603FD55-B55D-4C32-8E07-CFBA5B6A63BD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A603FD55-B55D-4C32-8E07-CFBA5B6A63BD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A603FD55-B55D-4C32-8E07-CFBA5B6A63BD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A603FD55-B55D-4C32-8E07-CFBA5B6A63BD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A603FD55-B55D-4C32-8E07-CFBA5B6A63BD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C50B8DC2-6E01-4695-B431-0588FDFF7F1B}
+	EndGlobalSection
+EndGlobal

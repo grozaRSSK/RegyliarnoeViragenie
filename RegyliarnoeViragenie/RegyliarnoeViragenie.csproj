@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Airbrush-IMAGE-ENHANCER-1764000830290-1764000830290-fotor-bg-remover-20251124191547.png" />
+    <None Remove="регуляр выраж.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Airbrush-IMAGE-ENHANCER-1764000830290-1764000830290-fotor-bg-remover-20251124191547.png" />
+    <Resource Include="регуляр выраж.png" />
+  </ItemGroup>
+
+</Project>
